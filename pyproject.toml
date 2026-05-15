@@ -1,0 +1,27 @@
+[project]
+name = "practica2-api"
+version = "1.0.0"
+description = "Practica 2 - API REST FastAPI para scoring de impago con incertidumbre"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "python-multipart>=0.0.12",
+    "pydantic>=2.9",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "scikit-learn>=1.8",
+    "scipy>=1.13",
+    "lightgbm>=4.6.0",
+    "catboost>=1.2.10",
+    "venn-abers>=1.4.6",
+    "skrub>=0.7.1",
+    "feature-engine>=1.9.4",
+    "sentence-transformers>=5.2.3",
+    "openpyxl>=3.1.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["api*", "src*"]

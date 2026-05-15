@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python-version
+.ipynb_checkpoints/
+.DS_Store
+catboost_info/
+.vscode/
+.idea/
+# Backup uploads (no commit)
+artifacts/uploaded_*.pkl
